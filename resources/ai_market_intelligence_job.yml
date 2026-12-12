@@ -13,9 +13,9 @@ resources:
 
       tasks:
         - task_key: extract_huggingface
+          environment_key: default
           notebook_task:
             notebook_path: ../02_extract_huggingface.ipynb
-            source: WORKSPACE
             base_parameters:
               limit: "100"
               sort: "downloads"
@@ -24,20 +24,25 @@ resources:
         - task_key: bronze_huggingface
           depends_on:
             - task_key: extract_huggingface
+          environment_key: default
           notebook_task:
             notebook_path: ../03_bronze_huggingface.ipynb
-            source: WORKSPACE
 
         - task_key: silver_huggingface
           depends_on:
             - task_key: bronze_huggingface
+          environment_key: default
           notebook_task:
             notebook_path: ../04_silver_huggingface.ipynb
-            source: WORKSPACE
 
         - task_key: gold_huggingface
           depends_on:
             - task_key: silver_huggingface
+          environment_key: default
           notebook_task:
             notebook_path: ../05_gold_huggingface.ipynb
-            source: WORKSPACE
+
+      environments:
+        - environment_key: default
+          spec:
+            environment_version: "4"
