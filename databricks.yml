@@ -1,0 +1,15 @@
+bundle:
+  name: ai_market_intelligence
+
+include:
+  - resources/*.yml
+
+workspace:
+  host: https://dbc-44ac9302-5f20.cloud.databricks.com
+
+targets:
+  dev:
+    default: true
+    mode: development
+    workspace:
+      host: https://dbc-44ac9302-5f20.cloud.databricks.com
