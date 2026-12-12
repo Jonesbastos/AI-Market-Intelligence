@@ -16,6 +16,12 @@ O projeto utiliza a arquitetura Medallion:
 - **Silver:** limpeza, padronização, validação e deduplicação dos registros.
 - **Gold:** construção de tabelas analíticas para indicadores e visualizações.
 
+## Dashboard
+
+Acesse o dashboard interativo do projeto:
+
+[Visualizar AI Market Intelligence — Hugging Face](https://dbc-44ac9302-5f20.cloud.databricks.com/dashboardsv3/01f1f5ae83391537a75749b15e5598c8/published?o=7474650989802347))
+
 ## Fonte de dados
 
 - Plataforma: Hugging Face Hub
